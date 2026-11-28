@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T02:01:14.950Z",
+  "updatedAt": "2026-11-28T16:13:27.682Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
@@ -39,6 +39,11 @@
   ],
   "shorts": [
     {
+      "id": "uw0KDYGuW1Y",
+      "title": "New Imaginarium Theater Boss Guide | Genshin Impact 7.2",
+      "published": "2026-11-28T15:00:08+00:00"
+    },
+    {
       "id": "hHgESXxQrgk",
       "title": "All 3 NEW Shrines of Depths in Snezhnaya ❄️ | Genshin Impact 7.2",
       "published": "2026-11-25T16:30:00+00:00"
@@ -72,11 +77,6 @@
       "id": "HOXDHT2mcOs",
       "title": "40 FREE Primogems 💎 ArchonsAnswers | Genshin Impact Code",
       "published": "2026-11-16T10:00:02+00:00"
-    },
-    {
-      "id": "axhnHS_cdok",
-      "title": "Spiral Abyss 7.2 Floor 12 Guide ⚔️ Teams & Boss Counters | Genshin Impact",
-      "published": "2026-11-15T11:30:12+00:00"
     }
   ]
 }
