@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:19:11.153Z",
+  "updatedAt": "2026-11-30T01:23:53.613Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
@@ -39,6 +39,11 @@
   ],
   "shorts": [
     {
+      "id": "rbsTDvlZNvQ",
+      "title": "Guia Teatro Fantasia 1 Dic | Genshin Impact",
+      "published": "2026-11-29T16:25:08+00:00"
+    },
+    {
       "id": "uw0KDYGuW1Y",
       "title": "New Imaginarium Theater Boss Guide | Genshin Impact 7.2",
       "published": "2026-11-28T15:00:08+00:00"
@@ -72,11 +77,6 @@
       "id": "vdA8y3O1VVc",
       "title": "Wavebinder Is Easier in Spiral Abyss 7.2 ⚡ | Genshin Impact",
       "published": "2026-11-17T17:11:35+00:00"
-    },
-    {
-      "id": "HOXDHT2mcOs",
-      "title": "40 FREE Primogems 💎 ArchonsAnswers | Genshin Impact Code",
-      "published": "2026-11-16T10:00:02+00:00"
     }
   ]
 }
