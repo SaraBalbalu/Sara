@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T04:35:01.714Z",
+  "updatedAt": "2026-12-04T09:56:49.893Z",
   "player": {
     "nickname": "Sara",
     "signature": "She/her Youtube: @LadySara01",
     "level": 60,
     "worldLevel": 9,
-    "achievements": 1691,
+    "achievements": 1692,
     "towerFloor": 12,
     "towerLevel": 3,
     "towerStars": 36,
@@ -223,7 +223,7 @@
           "elemBonus": 0
         },
         "constellations": 3,
-        "friendship": 7,
+        "friendship": 8,
         "weapon": {
           "icon": "UI_EquipIcon_Catalyst_Chernaya",
           "rarity": 5,
