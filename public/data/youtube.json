@@ -1,11 +1,16 @@
 {
-  "updatedAt": "2026-12-06T00:59:47.006Z",
+  "updatedAt": "2026-12-06T16:25:58.231Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
     "url": "https://www.youtube.com/@LadySara01"
   },
   "videos": [
+    {
+      "id": "DyFeDxiiHlk",
+      "title": "Seguimos jugando a Petit Planet",
+      "published": "2026-12-06T16:25:14+00:00"
+    },
     {
       "id": "XS8UkFTLgg4",
       "title": "Petit Planet desde cero 🌱 | El nuevo juego de HoYoverse",
@@ -30,11 +35,6 @@
       "id": "7lR9a5izsuc",
       "title": "Haciendo el Abismo 7.2 con Mitya ⚡ | Genshin Impact",
       "published": "2026-11-16T16:53:56+00:00"
-    },
-    {
-      "id": "i1ejPk6F8Ak",
-      "title": "Cómo encontrar y desbloquear al Asperizo arcaico | Genshin Impact 7.2",
-      "published": "2026-11-15T17:00:30+00:00"
     }
   ],
   "shorts": [
