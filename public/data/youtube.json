@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:15:14.937Z",
+  "updatedAt": "2026-12-07T20:49:56.730Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
@@ -8,8 +8,8 @@
   "videos": [
     {
       "id": "DyFeDxiiHlk",
-      "title": "Seguimos jugando a Petit Planet",
-      "published": "2026-12-06T16:25:14+00:00"
+      "title": "Seguimos jugando a Petit Planet 🌱 | Directo en español ",
+      "published": "2026-12-07T05:27:42+00:00"
     },
     {
       "id": "XS8UkFTLgg4",
@@ -38,6 +38,11 @@
     }
   ],
   "shorts": [
+    {
+      "id": "vbYo3fhV06o",
+      "title": "Genshin Caught Me Playing Petit Planet All Weekend 💀",
+      "published": "2026-12-07T11:00:23+00:00"
+    },
     {
       "id": "eVfdznYTACE",
       "title": "Asmoday Returns After 6 Years! | Genshin Impact 7.3",
@@ -72,11 +77,6 @@
       "id": "uw0KDYGuW1Y",
       "title": "New Imaginarium Theater Boss Guide | Genshin Impact 7.2",
       "published": "2026-11-28T15:00:08+00:00"
-    },
-    {
-      "id": "hHgESXxQrgk",
-      "title": "All 3 NEW Shrines of Depths in Snezhnaya ❄️ | Genshin Impact 7.2",
-      "published": "2026-11-25T16:30:00+00:00"
     }
   ]
 }
