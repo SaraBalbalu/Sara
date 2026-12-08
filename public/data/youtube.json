@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:49:56.730Z",
+  "updatedAt": "2026-12-08T19:35:32.282Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
@@ -39,6 +39,11 @@
   ],
   "shorts": [
     {
+      "id": "gS9-dlr5Q60",
+      "title": "Anastasya Changes Form in Combat?! | Genshin Impact 7.3",
+      "published": "2026-12-08T12:33:31+00:00"
+    },
+    {
       "id": "vbYo3fhV06o",
       "title": "Genshin Caught Me Playing Petit Planet All Weekend 💀",
       "published": "2026-12-07T11:00:23+00:00"
@@ -72,11 +77,6 @@
       "id": "rbsTDvlZNvQ",
       "title": "Guia Teatro Fantasia 1 Dic | Genshin Impact",
       "published": "2026-11-29T16:25:08+00:00"
-    },
-    {
-      "id": "uw0KDYGuW1Y",
-      "title": "New Imaginarium Theater Boss Guide | Genshin Impact 7.2",
-      "published": "2026-11-28T15:00:08+00:00"
     }
   ]
 }
