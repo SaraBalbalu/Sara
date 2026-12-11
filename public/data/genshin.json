@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:30:18.846Z",
+  "updatedAt": "2026-12-11T00:16:55.067Z",
   "player": {
     "nickname": "Sara",
     "signature": "She/her Youtube: @LadySara01",
@@ -223,7 +223,7 @@
           "elemBonus": 0
         },
         "constellations": 3,
-        "friendship": 8,
+        "friendship": 9,
         "weapon": {
           "icon": "UI_EquipIcon_Catalyst_Chernaya",
           "rarity": 5,

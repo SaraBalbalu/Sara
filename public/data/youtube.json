@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:30:39.309Z",
+  "updatedAt": "2026-12-11T00:17:10.359Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
@@ -39,6 +39,11 @@
   ],
   "shorts": [
     {
+      "id": "FPx4Rjdxwp0",
+      "title": "OMG, Has Anastasya Been Lying to Us All Along? ❄️ | Genshin Impact",
+      "published": "2026-12-10T12:14:10+00:00"
+    },
+    {
       "id": "lk3EQwnjwbg",
       "title": "I Played So Much Animal Crossing… Now I Love Petit Planet ✨",
       "published": "2026-12-09T17:42:12+00:00"
@@ -72,11 +77,6 @@
       "id": "GZ5xpfkqRNY",
       "title": "Livestream Announced! Who Is She? 👀 | Genshin Impact 7.3",
       "published": "2026-12-02T16:40:22+00:00"
-    },
-    {
-      "id": "sw_OMzhB5-Q",
-      "title": "Imaginarium Theater Resets Tomorrow! 🎭 | Genshin Impact",
-      "published": "2026-11-30T16:12:12+00:00"
     }
   ]
 }
