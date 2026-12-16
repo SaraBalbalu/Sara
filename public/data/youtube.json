@@ -1,11 +1,16 @@
 {
-  "updatedAt": "2026-12-16T02:58:39.113Z",
+  "updatedAt": "2026-12-16T18:01:51.958Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
     "url": "https://www.youtube.com/@LadySara01"
   },
   "videos": [
+    {
+      "id": "k-6mAd3fBrE",
+      "title": "¡MITYA ARRASA! ⚡ Abismo 7.3 con 36 ESTRELLAS ⭐ | Genshin Impact",
+      "published": "2026-12-16T17:23:17+00:00"
+    },
     {
       "id": "DyFeDxiiHlk",
       "title": "Seguimos jugando a Petit Planet 🌱 | Directo en español ",
@@ -30,14 +35,14 @@
       "id": "h0OciI0d7dQ",
       "title": "Abismo 7.2",
       "published": "2026-11-17T04:15:16+00:00"
-    },
-    {
-      "id": "7lR9a5izsuc",
-      "title": "Haciendo el Abismo 7.2 con Mitya ⚡ | Genshin Impact",
-      "published": "2026-11-16T16:53:56+00:00"
     }
   ],
   "shorts": [
+    {
+      "id": "KVQg4ZWJmR4",
+      "title": "🎂 Perdí el 50/50 de Anastasia en mi cumpleaños 😭 | Genshin Impact 7.3",
+      "published": "2026-12-16T10:00:02+00:00"
+    },
     {
       "id": "d0xg2Hd4rRM",
       "title": "¿¡Anastasya llega el día de MI CUMPLEAÑOS!? 🎂 | Genshin Impact",
@@ -72,11 +77,6 @@
       "id": "lk3EQwnjwbg",
       "title": "I Played So Much Animal Crossing… Now I Love Petit Planet ✨",
       "published": "2026-12-09T17:42:12+00:00"
-    },
-    {
-      "id": "gS9-dlr5Q60",
-      "title": "Anastasya Changes Form in Combat?! | Genshin Impact 7.3",
-      "published": "2026-12-08T12:33:31+00:00"
     }
   ]
 }
