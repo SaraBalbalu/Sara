@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:58:07.976Z",
+  "updatedAt": "2026-12-18T22:51:45.576Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
@@ -39,6 +39,11 @@
   ],
   "shorts": [
     {
+      "id": "350P1j6g2lU",
+      "title": "Venti vs. El que abrió los ojos 🌪️ | Abismo 7.3 de Genshin Impact",
+      "published": "2026-12-18T17:11:38+00:00"
+    },
+    {
       "id": "KVQg4ZWJmR4",
       "title": "🎂 Perdí el 50/50 de Anastasia en mi cumpleaños 😭 | Genshin Impact 7.3",
       "published": "2026-12-16T10:00:02+00:00"
@@ -72,11 +77,32 @@
       "id": "FPx4Rjdxwp0",
       "title": "OMG, Has Anastasya Been Lying to Us All Along? ❄️ | Genshin Impact",
       "published": "2026-12-10T12:14:10+00:00"
-    },
+    }
+  ],
+  "petitPlanet": [
     {
       "id": "lk3EQwnjwbg",
       "title": "I Played So Much Animal Crossing… Now I Love Petit Planet ✨",
-      "published": "2026-12-09T17:42:12+00:00"
+      "published": "2026-12-09T17:42:12+00:00",
+      "short": true
+    },
+    {
+      "id": "vbYo3fhV06o",
+      "title": "Genshin Caught Me Playing Petit Planet All Weekend 💀",
+      "published": "2026-12-07T11:00:23+00:00",
+      "short": true
+    },
+    {
+      "id": "DyFeDxiiHlk",
+      "title": "Seguimos jugando a Petit Planet 🌱 | Directo en español ",
+      "published": "2026-12-07T05:27:42+00:00",
+      "short": false
+    },
+    {
+      "id": "XS8UkFTLgg4",
+      "title": "Petit Planet desde cero 🌱 | El nuevo juego de HoYoverse",
+      "published": "2026-12-05T10:17:37+00:00",
+      "short": false
     }
   ]
 }
