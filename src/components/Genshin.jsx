@@ -13,12 +13,12 @@ export default function Genshin({ genshin }) {
     { label: t("genshin.achievements"), value: player.achievements, sub: "🏆" },
     {
       label: t("genshin.abyss"),
-      value: `${player.towerFloor}-${player.towerLevel}`,
+      value: player.towerFloor ? `${player.towerFloor}-${player.towerLevel}` : "—",
       sub: player.towerStars ? `${player.towerStars} ★` : "",
     },
     {
       label: t("genshin.theater"),
-      value: `${t("genshin.act")} ${player.theaterAct}`,
+      value: player.theaterAct ? `${t("genshin.act")} ${player.theaterAct}` : "—",
       sub: player.theaterStars ? `${player.theaterStars} ★` : "",
     },
   ];

@@ -9,6 +9,8 @@ import { dirname, join } from "node:path";
 const UID = "701046437";
 const YT_CHANNEL_ID = "UCk1RTSRukrwZ4yp9howY21A";
 const YT_HANDLE = "LadySara01";
+// les vidéos dont le titre correspond vont aussi dans la section Petit Planet
+const PETIT_PLANET = /petit\s*planet/i;
 // via jsDelivr plutôt que raw.githubusercontent.com : CDN mis en cache, pas de rate limit
 // (store/gi/ : l'ancien store/ à la racine n'est plus mis à jour)
 const ENKA_STORE = "https://cdn.jsdelivr.net/gh/EnkaNetwork/API-docs@master/store/gi";
@@ -245,6 +247,19 @@ async function fetchYouTube() {
     },
     videos: merge(videos, previous.videos).slice(0, 6),
     shorts: merge(shorts, previous.shorts).slice(0, 8),
+    // liste à part pour la section Petit Planet : sans elle, ces vidéos
+    // sortiraient des 6 dernières dès que Sara publie autre chose
+    petitPlanet: merge(
+      [
+        ...videos.map((v) => ({ ...v, short: false })),
+        ...shorts.map((v) => ({ ...v, short: true })),
+      ].filter((v) => PETIT_PLANET.test(v.title)),
+      [
+        ...(previous.petitPlanet ?? []),
+        ...(previous.videos ?? []).map((v) => ({ ...v, short: false })),
+        ...(previous.shorts ?? []).map((v) => ({ ...v, short: true })),
+      ].filter((v, i, all) => PETIT_PLANET.test(v.title) && all.findIndex((x) => x.id === v.id) === i),
+    ).slice(0, 6),
   };
 }
 

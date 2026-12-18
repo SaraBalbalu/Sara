@@ -5,6 +5,11 @@ export const LINKS = {
   // pseudo Ko-fi, depuis l'URL https://ko-fi.com/<pseudo>
   // (mettre null pour masquer la section « Soutiens-moi »)
   kofi: "balbalu",
+  // code de l'invitation Discord permanente (https://discord.gg/<code>)
+  // (mettre null pour masquer la section Discord)
+  discord: "9bs4E7KrEn",
 };
+
+export const discordUrl = () => (LINKS.discord ? `https://discord.gg/${LINKS.discord}` : null);
 
 export const kofiUrl = () => (LINKS.kofi ? `https://ko-fi.com/${LINKS.kofi}` : null);

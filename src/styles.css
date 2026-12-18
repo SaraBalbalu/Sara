@@ -1304,6 +1304,126 @@ footer {
   color: rgba(179, 169, 217, 0.65);
 }
 
+/* --- Petit Planet -------------------------------------------------------------------- */
+
+.pp-intro {
+  max-width: 620px;
+  margin: 22px auto 0;
+  text-align: center;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.pp-intro svg {
+  vertical-align: -5px;
+  margin-right: 4px;
+  color: #9be3a4;
+}
+
+.petit-planet .video-card:hover {
+  border-color: rgba(155, 227, 164, 0.6);
+}
+
+.pp-short-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(11, 8, 32, 0.75);
+  color: #9be3a4;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* --- Discord ------------------------------------------------------------------------ */
+
+.discord-card {
+  max-width: 560px;
+  margin: 40px auto 0;
+  padding: 30px 30px 32px;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(88, 101, 242, 0.18), transparent 65%),
+    var(--glass);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  text-align: center;
+}
+
+.discord-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  text-align: left;
+}
+
+.discord-icon {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #5865f2;
+  color: #fff;
+  box-shadow: 0 0 0 2px rgba(232, 199, 110, 0.5), 0 8px 26px rgba(88, 101, 242, 0.35);
+}
+
+.discord-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.discord-name {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.7rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.discord-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.discord-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #3ba55d;
+  box-shadow: 0 0 6px #3ba55d;
+}
+
+.discord-text {
+  margin: 22px 0 26px;
+  font-weight: 300;
+  line-height: 1.75;
+}
+
+.btn-discord {
+  border-color: rgba(88, 101, 242, 0.6);
+}
+
+.btn-discord svg {
+  color: #8c96ff;
+}
+
+.btn-discord:hover {
+  box-shadow: 0 8px 30px rgba(88, 101, 242, 0.4);
+  border-color: rgba(120, 132, 255, 0.9);
+}
+
 /* --- Divers ------------------------------------------------------------------------ */
 
 @media (max-width: 560px) {

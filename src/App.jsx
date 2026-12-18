@@ -7,6 +7,8 @@ import Hero from "./components/Hero.jsx";
 import Videos from "./components/Videos.jsx";
 import TikTok from "./components/TikTok.jsx";
 import Genshin from "./components/Genshin.jsx";
+import PetitPlanet from "./components/PetitPlanet.jsx";
+import Discord from "./components/Discord.jsx";
 import About from "./components/About.jsx";
 import Support from "./components/Support.jsx";
 import Footer from "./components/Footer.jsx";
@@ -36,6 +38,8 @@ export default function App() {
         <Videos youtube={youtube} />
         <TikTok />
         <Genshin genshin={genshin} />
+        <PetitPlanet youtube={youtube} />
+        <Discord />
         <About />
         <Support />
       </main>

@@ -1,9 +1,10 @@
 import { useI18n } from "../i18n.jsx";
-import { LINKS, kofiUrl } from "../config.js";
+import { LINKS, kofiUrl, discordUrl } from "../config.js";
 
 export default function Footer() {
   const { t } = useI18n();
   const kofi = kofiUrl();
+  const discord = discordUrl();
 
   return (
     <footer className="footer">
@@ -15,6 +16,14 @@ export default function Footer() {
         <a href={LINKS.tiktok} target="_blank" rel="noreferrer">
           TikTok
         </a>
+        {discord && (
+          <>
+            <span aria-hidden="true">✦</span>
+            <a href={discord} target="_blank" rel="noreferrer">
+              Discord
+            </a>
+          </>
+        )}
         {kofi && (
           <>
             <span aria-hidden="true">✦</span>
