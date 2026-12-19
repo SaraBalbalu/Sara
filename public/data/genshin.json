@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:51:30.448Z",
+  "updatedAt": "2026-12-19T13:19:04.498Z",
   "player": {
     "nickname": "Sara",
     "signature": "She/her Youtube: @LadySara01",
@@ -11,7 +11,7 @@
     "towerStars": 36,
     "theaterAct": 10,
     "theaterStars": 12,
-    "fetterCount": 90,
+    "fetterCount": 91,
     "profilePicture": "UI_AvatarIcon_Vesna_Circle"
   },
   "characters": [
@@ -223,7 +223,7 @@
           "elemBonus": 0
         },
         "constellations": 3,
-        "friendship": 9,
+        "friendship": 10,
         "weapon": {
           "icon": "UI_EquipIcon_Catalyst_Chernaya",
           "rarity": 5,
