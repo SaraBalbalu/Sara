@@ -1,11 +1,16 @@
 {
-  "updatedAt": "2026-12-20T13:28:26.368Z",
+  "updatedAt": "2026-12-20T22:30:26.857Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
     "url": "https://www.youtube.com/@LadySara01"
   },
   "videos": [
+    {
+      "id": "sHc0V26FfJw",
+      "title": "El destino de Teyvat ❄️ Anastasia y la misión completa VII y VIII | Genshin Impact 7.3",
+      "published": "2026-12-20T15:41:20+00:00"
+    },
     {
       "id": "k-6mAd3fBrE",
       "title": "¡MITYA ARRASA! ⚡ Abismo 7.3 con 36 ESTRELLAS ⭐ | Genshin Impact",
@@ -30,14 +35,14 @@
       "id": "1wL2yO0zWtA",
       "title": "The Crystal City in the Gorge's Depths | World Quest Walkthrough | Genshin Impact 7.2",
       "published": "2026-11-19T17:00:33+00:00"
-    },
-    {
-      "id": "h0OciI0d7dQ",
-      "title": "Abismo 7.2",
-      "published": "2026-11-17T04:15:16+00:00"
     }
   ],
   "shorts": [
+    {
+      "id": "Wb8c_W08ezI",
+      "title": "No me convence lo que dice Aether… ¿Soy la única? 🤨 | Genshin Impact",
+      "published": "2026-12-20T17:14:41+00:00"
+    },
     {
       "id": "31OLmHggBbI",
       "title": "Me voy a quedar sin Anastasia 😢 | Genshin Impact",
@@ -72,11 +77,6 @@
       "id": "T4kMXA7fEpU",
       "title": "🔥 ABISMO 7.3 | Los 6 Jefes y Mejores Equipos para el Piso 12 – Genshin Impact",
       "published": "2026-12-13T17:00:05+00:00"
-    },
-    {
-      "id": "73Ss2i8gIqo",
-      "title": "New Buffs for 10 Liyue Characters?! | Genshin Impact",
-      "published": "2026-12-11T12:35:30+00:00"
     }
   ],
   "petitPlanet": [
