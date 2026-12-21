@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:30:26.857Z",
+  "updatedAt": "2026-12-21T16:55:33.377Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
@@ -39,6 +39,11 @@
   ],
   "shorts": [
     {
+      "id": "sFKePBj_8io",
+      "title": "Guía rápida de Estigia 7.3 | Los 3 jefes y mis equipos (23 dic) #genshinimpact",
+      "published": "2026-12-21T15:00:39+00:00"
+    },
+    {
       "id": "Wb8c_W08ezI",
       "title": "No me convence lo que dice Aether… ¿Soy la única? 🤨 | Genshin Impact",
       "published": "2026-12-20T17:14:41+00:00"
@@ -72,11 +77,6 @@
       "id": "t--myJkre8Q",
       "title": "¿Anastasya o Danica? ¿Por quién vas a tirar? ❄️⚡ | Genshin Impact",
       "published": "2026-12-14T15:51:07+00:00"
-    },
-    {
-      "id": "T4kMXA7fEpU",
-      "title": "🔥 ABISMO 7.3 | Los 6 Jefes y Mejores Equipos para el Piso 12 – Genshin Impact",
-      "published": "2026-12-13T17:00:05+00:00"
     }
   ],
   "petitPlanet": [
