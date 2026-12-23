@@ -1,11 +1,16 @@
 {
-  "updatedAt": "2026-12-23T14:57:02.183Z",
+  "updatedAt": "2026-12-23T23:44:44.767Z",
   "channel": {
     "id": "UCk1RTSRukrwZ4yp9howY21A",
     "handle": "LadySara01",
     "url": "https://www.youtube.com/@LadySara01"
   },
   "videos": [
+    {
+      "id": "wIwQOS0TXpU",
+      "title": "Esta Estigia 7.3 sí que me costó 😅 | 3 jefes en Intrépida | Genshin Impact",
+      "published": "2026-12-23T15:12:34+00:00"
+    },
     {
       "id": "sHc0V26FfJw",
       "title": "El destino de Teyvat ❄️ Anastasia y la misión completa VII y VIII | Genshin Impact 7.3",
@@ -30,11 +35,6 @@
       "id": "WFDZ_rlePew",
       "title": "Teatro Fantasía 7.2 enferma 🌙 12/12 estrellas en Modo Lunar | Genshin Impact",
       "published": "2026-12-01T16:12:15+00:00"
-    },
-    {
-      "id": "1wL2yO0zWtA",
-      "title": "The Crystal City in the Gorge's Depths | World Quest Walkthrough | Genshin Impact 7.2",
-      "published": "2026-11-19T17:00:33+00:00"
     }
   ],
   "shorts": [
