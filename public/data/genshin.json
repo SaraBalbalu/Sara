@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:50:14.753Z",
+  "updatedAt": "2026-12-25T23:27:09.019Z",
   "player": {
     "nickname": "Sara",
     "signature": "She/her Youtube: @LadySara01",
@@ -215,8 +215,8 @@
         "stats": {
           "hp": 17220,
           "atk": 1308,
-          "def": 843,
-          "em": 571,
+          "def": 826,
+          "em": 590,
           "critRate": 58.3,
           "critDmg": 293.1,
           "er": 133.7,
