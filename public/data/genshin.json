@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:45:40.660Z",
+  "updatedAt": "2027-01-01T15:52:13.275Z",
   "player": {
     "nickname": "Sara",
     "signature": "She/her Youtube: @LadySara01",
@@ -9,8 +9,8 @@
     "towerFloor": 12,
     "towerLevel": 3,
     "towerStars": 36,
-    "theaterAct": 10,
-    "theaterStars": 12,
+    "theaterAct": null,
+    "theaterStars": null,
     "fetterCount": 91,
     "profilePicture": "UI_AvatarIcon_Vesna_Circle"
   },
